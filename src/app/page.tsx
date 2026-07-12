@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Image from "next/image";
+import ParticleBackground from "@/components/ParticleBackground";
 import styles from "./page.module.css";
 
 const TECH_STACK = [
@@ -37,16 +38,17 @@ export default function Home() {
     setTimeout(() => {
       setAnimationState('leaving');
 
-      // Reset to idle after fade-out completes
       setTimeout(() => {
         setAnimationState('idle');
       }, 1500);
-    }, 6000); // Wait 6 seconds before disappearing
+    }, 6000);
   };
 
   return (
-    <div className={styles.container}>
-      {/* Floating Tech Stack */}
+    <>
+      <ParticleBackground />
+      <div className={styles.container}>
+      
       {TECH_STACK.map((tech, index) => {
         let stateClass = "";
         if (animationState === 'entering') stateClass = styles.techPillEntering;
@@ -70,7 +72,6 @@ export default function Home() {
         );
       })}
 
-      {/* Top Navigation */}
       <nav className={styles.navPill}>
         <div className={styles.navItem} onClick={toggleTheme} style={{ cursor: 'pointer' }}>
           {theme === 'light' ? (
@@ -99,7 +100,6 @@ export default function Home() {
         <div className={styles.navItem}>contact</div>
       </nav>
 
-      {/* Main Content */}
       <main className={styles.main}>
         <Image
           src="/profile.jpg"
@@ -125,7 +125,6 @@ export default function Home() {
         </h1>
       </main>
 
-      {/* Bottom Dock */}
       <div className={styles.dock}>
         <div className={`${styles.dockIcon} ${styles.bgBlue}`} data-name="LinkedIn">
           <svg width="28" height="28" viewBox="0 0 24 24" fill="white">
@@ -149,6 +148,7 @@ export default function Home() {
           </svg>
         </div>
       </div>
-    </div>
+      </div>
+    </>
   );
 }
