@@ -7,7 +7,6 @@
   padding-top: 40px;
 }
 
-/* Top Navigation Pill */
 .navPill {
   display: flex;
   align-items: center;
@@ -41,7 +40,6 @@
   opacity: 0.3;
 }
 
-/* Main Content */
 .main {
   display: flex;
   flex-direction: column;
@@ -104,7 +102,6 @@
   transform: scale(0.9);
 }
 
-/* Bottom Dock */
 .dock {
   position: absolute;
   bottom: 130px;
@@ -186,7 +183,6 @@
   z-index: 10;
 }
 
-/* Specific icon backgrounds from mockup */
 .bgYellow {
   background-color: #f6d140;
 }
@@ -228,7 +224,6 @@
   background-color: #4da5ff;
 }
 
-/* Floating Tech Stack */
 .techPill {
   position: absolute;
   background: color-mix(in srgb, var(--pill-color) 15%, var(--background));
@@ -247,7 +242,7 @@
   transform: scale(0.2) translate(-50%, -50%);
   pointer-events: none;
   z-index: 5;
-  transition: none; /* Instant snap to center when idle */
+  transition: none; 
 }
 
 .techPillEntering {
@@ -260,7 +255,7 @@
 .techPillLeaving {
   opacity: 0;
   transform: scale(1) translate(0, 0);
-  transition: opacity 1.5s ease-out, transform 0.8s ease-out; /* Fade out in place */
+  transition: opacity 1.5s ease-out, transform 0.8s ease-out; 
 }
 
 @keyframes floatTech {
@@ -275,7 +270,6 @@
   background-color: var(--pill-color);
 }
 
-/* Responsive adjustments */
 @media (max-width: 768px) {
   .heading {
     font-size: 2.5rem;
