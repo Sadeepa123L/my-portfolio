@@ -13,12 +13,13 @@
   align-items: center;
   gap: 8px;
   background-color: var(--pill-bg);
-  border: 1px solid #d1d5db;
+  border: 1px solid var(--pill-border);
   padding: 10px 24px;
   border-radius: 999px;
   backdrop-filter: blur(10px);
   font-size: 0.85rem;
   color: var(--text-muted);
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
 }
 
 .navItem {
@@ -36,7 +37,8 @@
 .divider {
   width: 1px;
   height: 12px;
-  background-color: #d1d5db;
+  background-color: var(--text-muted);
+  opacity: 0.3;
 }
 
 /* Main Content */
@@ -57,9 +59,10 @@
 
 .name {
   font-size: 1.1rem;
-  color: #444444;
+  color: var(--text-muted);
   font-weight: 500;
   margin-bottom: 48px;
+  transition: color 0.3s ease;
 }
 
 .heading {
@@ -108,12 +111,13 @@
   display: flex;
   align-items: center;
   gap: 12px;
-  background-color: rgba(235, 235, 235, 0.6);
+  background-color: var(--dock-bg);
   padding: 10px 14px;
   border-radius: 22px;
   backdrop-filter: blur(20px);
-  border: 1px solid rgba(255, 255, 255, 0.8);
-  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.06), inset 0 0 0 1px rgba(255, 255, 255, 0.5), 0 10px 30px rgba(0, 0, 0, 0.1);
+  border: 1px solid var(--dock-border);
+  box-shadow: 0 0 0 1px var(--dock-shadow-1), inset 0 0 0 1px var(--dock-shadow-inner), 0 10px 30px var(--dock-shadow-2);
+  transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
 .dockIcon {
@@ -227,7 +231,7 @@
 /* Floating Tech Stack */
 .techPill {
   position: absolute;
-  background: color-mix(in srgb, var(--pill-color) 15%, white);
+  background: color-mix(in srgb, var(--pill-color) 15%, var(--background));
   backdrop-filter: blur(10px);
   padding: 6px 14px;
   border-radius: 20px;
@@ -238,7 +242,7 @@
   font-weight: 500;
   color: var(--pill-color);
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
-  border: 1px solid color-mix(in srgb, var(--pill-color) 25%, white);
+  border: 1px solid color-mix(in srgb, var(--pill-color) 25%, var(--background));
   opacity: 0;
   transform: scale(0.2) translate(-50%, -50%);
   pointer-events: none;
