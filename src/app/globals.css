@@ -1,18 +1,4 @@
 :root {
-  --background: #f4f4f4;
-  --foreground: #111111;
-  --pill-bg: rgba(255, 255, 255, 0.7);
-  --pill-border: rgba(0, 0, 0, 0.05);
-  --pill-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
-  --text-muted: #666666;
-  --dock-bg: rgba(235, 235, 235, 0.6);
-  --dock-border: rgba(255, 255, 255, 0.8);
-  --dock-shadow-1: rgba(0, 0, 0, 0.06);
-  --dock-shadow-inner: rgba(255, 255, 255, 0.5);
-  --dock-shadow-2: rgba(0, 0, 0, 0.1);
-}
-
-[data-theme="dark"] {
   --background: #111111;
   --foreground: #f4f4f4;
   --pill-bg: rgba(30, 30, 30, 0.7);
@@ -24,6 +10,20 @@
   --dock-shadow-1: rgba(0, 0, 0, 0.3);
   --dock-shadow-inner: rgba(255, 255, 255, 0.05);
   --dock-shadow-2: rgba(0, 0, 0, 0.5);
+}
+
+[data-theme="light"] {
+  --background: #f4f4f4;
+  --foreground: #111111;
+  --pill-bg: rgba(255, 255, 255, 0.7);
+  --pill-border: rgba(0, 0, 0, 0.05);
+  --pill-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  --text-muted: #666666;
+  --dock-bg: rgba(235, 235, 235, 0.6);
+  --dock-border: rgba(255, 255, 255, 0.8);
+  --dock-shadow-1: rgba(0, 0, 0, 0.06);
+  --dock-shadow-inner: rgba(255, 255, 255, 0.5);
+  --dock-shadow-2: rgba(0, 0, 0, 0.1);
 }
 
 html,
@@ -45,11 +45,11 @@ body {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
-  cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="%23111111" /></svg>') 12 12, auto !important;
+  cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="%23f4f4f4" /></svg>') 12 12, auto !important;
 }
 
-[data-theme="dark"] * {
-  cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="%23f4f4f4" /></svg>') 12 12, auto !important;
+[data-theme="light"] * {
+  cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="%23111111" /></svg>') 12 12, auto !important;
 }
 
 a {
