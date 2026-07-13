@@ -20,7 +20,7 @@ const TECH_STACK = [
 
 export default function Home() {
   const [animationState, setAnimationState] = useState<'idle' | 'entering' | 'leaving'>('idle');
-  const [theme, setTheme] = useState<'light' | 'dark'>('light');
+  const [theme, setTheme] = useState<'light' | 'dark'>('dark');
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
