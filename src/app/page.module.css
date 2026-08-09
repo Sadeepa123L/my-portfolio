@@ -7,38 +7,7 @@
   padding-top: 40px;
 }
 
-.navPill {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  background-color: var(--pill-bg);
-  border: 1px solid var(--pill-border);
-  padding: 10px 24px;
-  border-radius: 999px;
-  backdrop-filter: blur(10px);
-  font-size: 0.85rem;
-  color: var(--text-muted);
-  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
-}
 
-.navItem {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  cursor: pointer;
-  transition: color 0.2s;
-}
-
-.navItem:hover {
-  color: var(--foreground);
-}
-
-.divider {
-  width: 1px;
-  height: 12px;
-  background-color: var(--text-muted);
-  opacity: 0.3;
-}
 
 .main {
   display: flex;

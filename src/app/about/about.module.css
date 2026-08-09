@@ -1,0 +1,80 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  position: relative;
+  align-items: center;
+  padding: 120px 20px 60px; /* Top padding to account for fixed navbar */
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.greeting {
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-bottom: 2rem;
+  align-self: flex-start;
+  color: var(--foreground);
+}
+
+.paragraph {
+  font-size: 1.25rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+  align-self: flex-start;
+  max-width: 600px;
+}
+
+.links {
+  display: flex;
+  gap: 24px;
+  margin-top: 32px;
+  align-self: flex-start;
+  opacity: 0;
+  animation: fadeIn 0.5s ease-in forwards;
+  animation-delay: 2s; /* Appears after typing effect roughly finishes */
+}
+
+.showLinksInstantly {
+  opacity: 1 !important;
+  animation: none !important;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+.linkItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: var(--text-muted);
+  font-size: 1rem;
+  transition: color 0.2s ease;
+  position: relative;
+}
+
+.linkItem::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  transform: scaleX(0);
+  height: 1px;
+  bottom: 0;
+  left: 0;
+  background-color: var(--foreground);
+  transform-origin: bottom right;
+  transition: transform 0.25s ease-out;
+}
+
+.linkItem:hover {
+  color: var(--foreground);
+}
+
+.linkItem:hover::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
