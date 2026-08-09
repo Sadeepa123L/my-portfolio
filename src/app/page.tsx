@@ -72,8 +72,8 @@ export default function Home() {
         <Image
           src="/profile.jpg"
           alt="Profile Picture"
-          width={140}
-          height={140}
+          width={180}
+          height={180}
           className={styles.profilePic}
         />
         <h2 className={styles.name}>Sadeepa Lakshan</h2>

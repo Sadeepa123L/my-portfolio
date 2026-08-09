@@ -1,5 +1,5 @@
 :root {
-  --background: #111111;
+  --background: #000000;
   --foreground: #f4f4f4;
   --pill-bg: rgba(30, 30, 30, 0.7);
   --pill-border: rgba(255, 255, 255, 0.1);
@@ -35,7 +35,7 @@ body {
   margin: 0;
   padding: 0;
   font-family: var(--font-geist-sans), sans-serif;
-  height: 100vh;
+  min-height: 100vh;
   display: flex;
   flex-direction: column;
   transition: background-color 0.3s ease, color 0.3s ease;
